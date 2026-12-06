@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-06T02:31:38.126Z",
+  "slug": "studiopilates",
+  "name": "Studio Pilates",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Gyms & fitness studios",
+    "niche": "gyms & fitness studios",
+    "group": "Fitness & education"
+  },
+  "contact": {
+    "phone": "+64273523866",
+    "email": "harewood@studiopilates.com",
+    "address": "655 Russley Rd, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/185216194672518",
+    "instagram": "https://www.instagram.com/studiopilates_Harewood"
+  },
+  "about": {
+    "overview": "Studio Pilates Harwood offers low impact workouts focused on total body strengthening and toning, delivering incredible results you'll feel and see.",
+    "tagline": "Harewood Studio Pilates",
+    "services": [
+      "JOIN THE COMMUNITY ATSTUDIO PILATES HAREWOOD",
+      "NEW TO STUDIO PILATES? TRY US TODAY!",
+      "COME TRY STUDIO PILATES WITH ME"
+    ]
+  },
+  "before": {
+    "url": "https://www.studiopilates.com/studios/harewood/",
+    "domain": "studiopilates.com",
+    "finalUrl": "https://www.studiopilates.com/studios/harewood/",
+    "title": "Reformer Pilates Harewood | Studio Pilates",
+    "pages": 17,
+    "score": 36,
+    "assessedAt": "2026-12-05T14:23:02.924Z",
+    "issues": [
+      {
+        "id": "legacy-markup",
+        "title": "Built with legacy page techniques",
+        "evidence": "1 deprecated tags and 0 layout tables found (modern sites use responsive CSS)."
+      },
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/studio-pilates/",
+    "repoUrl": "https://github.com/tova-studio/studio-pilates",
+    "generator": "claude",
+    "accent": "#f78da7",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-06T02:31:38.126Z"
+  }
+}
